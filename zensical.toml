@@ -11,8 +11,26 @@ site_name = "Documentation"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Get started" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
+    { "Home" = "index.md" },
+    { "Main dictionaries" = [
+        { "Main Countries dictionary" = "main_dictionaries/main.md" },
+        { "Russia dictionary" = "main_dictionaries/russia.md" },
+        { "United States dictionary" = "main_dictionaries/united_states.md" },
+        { "Vietnam dictionary" = "main_dictionaries/vietnam.md" },
+    ] },
+    { "Unrecognised dictionaries" = [
+        { "Main Unrecognised states dictionary" = "unrecognised_dictionaries/main.md" },
+        { "Transnistra dictionary" = "unrecognised_dictionaries/transnistria.md" },
+    ] },
+    { "Themed dictionaries" = [
+        { "Communist states dictionary" = "themed_dictionaries/communist_states.md" },
+        { "European Union dictionary" = "themed_dictionaries/european_union.md" },
+    ] },
+    { "Tools" = [
+        { "Quick functions" = "tools/quick_functions.md" },
+        { "ISO Finder" = "tools/iso_finder.md" },
+    ] },
+    { "Changelog" = "changelog.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
