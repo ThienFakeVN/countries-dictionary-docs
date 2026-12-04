@@ -526,3 +526,16 @@ __Updated__
 __Updated__
 
 - Monthly updated population information
+
+## [10.0.0] 2026.12.04
+My apology for not keeping my French promise, but eh, there's some restructuring here.
+
+__Removed__
+
+- Removed the documentation, it was moved to https://thienfakevn.github.io/countries-dictionary-docs/.
+
+    - The Vietnamese documentation was unfortunately removed =( Tạm biệt
+
+__Updated__
+
+- Monthly updated population information
